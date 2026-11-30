@@ -6,6 +6,10 @@
 
 [下载浩辰 CAD / AutoCAD 通用 ZIP](downloads/ParkingCAD-Windows-v3.9.3.zip?raw=true)。两款 CAD 都加载解压目录里的 `AIPPM.lsp`，操作步骤相同。
 
+2026-11-30 离线修订。可直接选 CAD 轮廓或导入 DXF，使用自己的场地图排布。已移除在线地图取地、地址搜索和卫星底图。解压后可在 `Contents/LICENSES.txt` 查看随包声明，也可查看[第三方组件与参考项目清单](THIRD-PARTY-NOTICES.txt)。
+
+当前通用 ZIP 的 SHA-256 为 `cf48616841824b4d5fefee7657918641c42884e8010a0b1646d41f96ca4ff373`。
+
 > **生成前请先保存所有 CAD 图纸，单独打开待排图纸。** 地块过大或单位选错，生成时可能导致 CAD 闪退。
 
 ## 安装与使用
